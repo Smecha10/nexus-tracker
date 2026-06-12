@@ -1,0 +1,10 @@
+# dependencies / build output
+node_modules/
+dist/
+
+# personal data — the vault never goes to the public repo
+vault/
+
+# local settings
+*.local
+.claude/settings.local.json
